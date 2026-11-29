@@ -2,16 +2,16 @@
   "project": "btc-calls",
   "rule": "v1",
   "horizon_min": 60,
-  "verdict": "WORSE THAN A COIN FLIP (95% range is below 50%)",
-  "scored": 213,
-  "hits": 92,
-  "hit_rate_pct": 43.2,
+  "verdict": "NOT DISTINGUISHABLE FROM A COIN FLIP (95% range includes 50%)",
+  "scored": 214,
+  "hits": 93,
+  "hit_rate_pct": 43.5,
   "ci95_pct": [
     37,
     50
   ],
   "avg_brier": 0.255,
-  "always_higher_hit_rate_pct": 53.5,
+  "always_higher_hit_rate_pct": 53.3,
   "pending": 1,
-  "updated": "2026-11-29T08:30:42Z"
+  "updated": "2026-11-29T17:35:18Z"
 }
