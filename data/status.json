@@ -3,15 +3,15 @@
   "rule": "v1",
   "horizon_min": 60,
   "verdict": "NOT DISTINGUISHABLE FROM A COIN FLIP (95% range includes 50%)",
-  "scored": 293,
+  "scored": 294,
   "hits": 133,
-  "hit_rate_pct": 45.4,
+  "hit_rate_pct": 45.2,
   "ci95_pct": [
     40,
     51
   ],
   "avg_brier": 0.254,
-  "always_higher_hit_rate_pct": 53.9,
+  "always_higher_hit_rate_pct": 53.7,
   "pending": 1,
-  "updated": "2026-12-28T05:44:46Z"
+  "updated": "2026-12-28T16:03:15Z"
 }
